@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | rgergrgrg</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            background-color: #121212;
+            color: #ffffff;
+        }
+        header, footer {
+            padding: 20px;
+            text-align: center;
+            background-color: #1f1f1f;
+        }
+        main {
+            padding: 20px;
+            flex: 1;
+        }
+        .hero {
+            text-align: center;
+            background-image: url('https://source.unsplash.com/1024x400/?restaurant');
+            background-size: cover;
+            background-position: center;
+            padding: 60px 20px;
+            color: #ffffff;
+        }
+        .about, .features, .testimonials, .gallery, .contact {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .features-grid, .gallery-grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        }
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.3);
+        }
+        .cta-button {
+            background-color: #ff6347;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .cta-button:hover {
+            background-color: #ff4500;
+        }
+        @media (max-width: 768px) {
+            .hero {
+                padding: 40px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>rgergrgrg</h1>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Welcome to rgergrgrg</h2>
+            <p>Experience the finest dining with us.</p>
+            <button class="cta-button">Book a Table</button>
+        </section>
+        <section class="about">
+            <h2>About Us</h2>
+            <p>gfrgqergrg - Delight in every bite.</p>
+        </section>
+        <section class="features">
+            <h2>Our Features</h2>
+            <div class="features-grid">
+                <div><i class="fas fa-utensils"></i><p>Exquisite Cuisine</p></div>
+                <div><i class="fas fa-wine-glass"></i><p>Fine Wine Selection</p></div>
+                <div><i class="fas fa-cocktail"></i><p>Crafted Cocktails</p></div>
+            </div>
+        </section>
+        <section class="testimonials">
+            <h2>What Our Customers Say</h2>
+            <blockquote>"An unforgettable dining experience!"</blockquote>
+            <blockquote>"The atmosphere is as delightful as the food."</blockquote>
+        </section>
+        <section class="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <img src="https://source.unsplash.com/400x300/?food" alt="Delicious Dish">
+                <img src="https://source.unsplash.com/400x300/?restaurant-interior" alt="Restaurant Interior">
+                <img src="https://source.unsplash.com/400x300/?chef" alt="Chef in Action">
+            </div>
+        </section>
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <p>Call us at <a href="tel:+1234567890">+1234567890</a> or email <a href="mailto:info@rgergrgrg.com">info@rgergrgrg.com</a></p>
+            <button class="cta-button">Reserve Now</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 rgergrgrg. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | rgergrgrg</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            flex-direction: column;
+            background-color: #222;
+            color: #eee;
+        }
+        header, footer {
+            padding: 20px;
+            text-align: center;
+            background-color: #333;
+        }
+        main {
+            padding: 20px;
+            flex: 1;
+        }
+        .hero {
+            text-align: center;
+            background-image: url('https://source.unsplash.com/1024x400/?fine-dining');
+            background-size: cover;
+            background-position: center;
+            padding: 60px 20px;
+            color: #ffffff;
+        }
+        .overview, .services-list, .testimonials, .showcase, .contact {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .services-grid, .showcase-grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        }
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.3);
+        }
+        .cta-button {
+            background-color: #32cd32;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .cta-button:hover {
+            background-color: #228b22;
+        }
+        @media (max-width: 768px) {
+            .hero {
+                padding: 40px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>rgergrgrg Services</h1>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Explore Our Exceptional Services</h2>
+            <p>Dedicated to bringing you the best dining experience.</p>
+            <button class="cta-button">Discover More</button>
+        </section>
+        <section class="overview">
+            <h2>Overview</h2>
+            <p>Our services cater to every occasion and preference.</p>
+        </section>
+        <section class="services-list">
+            <h2>Services We Offer</h2>
+            <div class="services-grid">
+                <div><i class="fas fa-concierge-bell"></i><p>Personalized Dining</p></div>
+                <div><i class="fas fa-birthday-cake"></i><p>Event Catering</p></div>
+                <div><i class="fas fa-glass-cheers"></i><p>Private Parties</p></div>
+            </div>
+        </section>
+        <section class="testimonials">
+            <h2>Client Testimonials</h2>
+            <blockquote>"Our event was a huge success, thanks to their team!"</blockquote>
+            <blockquote>"They made our anniversary unforgettable."</blockquote>
+        </section>
+        <section class="showcase">
+            <h2>Service Showcase</h2>
+            <div class="showcase-grid">
+                <img src="https://source.unsplash.com/400x300/?event-catering" alt="Event Catering">
+                <img src="https://source.unsplash.com/400x300/?private-dining" alt="Private Dining">
+                <img src="https://source.unsplash.com/400x300/?party" alt="Party Setup">
+            </div>
+        </section>
+        <section class="contact">
+            <h2>Get in Touch</h2>
+            <p>Reach us at <a href="tel:+1234567890">+1234567890</a> or email <a href="mailto:services@rgergrgrg.com">services@rgergrgrg.com</a></p>
+            <button class="cta-button">Contact Us</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 rgergrgrg. All rights reserved.</p>
+    </footer>
+</body>
+</html>
